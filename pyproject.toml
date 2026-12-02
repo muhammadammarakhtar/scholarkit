@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scholarkit"
+version = "0.1.0"
+description = "Zero-dependency Python CLI and library for academic citations (DOI/arXiv to BibTeX, APA, IEEE, MLA), GPA/CGPA calculation, and spaced study planning."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Muhammad Ammar Akhtar", email = "220339661+muhammadammarakhtar@users.noreply.github.com" }
+]
+keywords = [
+    "academic",
+    "citation",
+    "bibtex",
+    "doi",
+    "arxiv",
+    "apa",
+    "ieee",
+    "gpa",
+    "cgpa",
+    "study-planner",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Text Processing :: Markup :: LaTeX",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/muhammadammarakhtar/scholarkit"
+Repository = "https://github.com/muhammadammarakhtar/scholarkit"
+Issues = "https://github.com/muhammadammarakhtar/scholarkit/issues"
+Changelog = "https://github.com/muhammadammarakhtar/scholarkit/releases"
+
+[project.scripts]
+scholarkit = "scholarkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
